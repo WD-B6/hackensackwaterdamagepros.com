@@ -1,0 +1,20 @@
+{
+ "name": "Hackensack Water Damage Pros",
+ "short_name": "HK Water Damage",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#F6F8F3",
+ "theme_color": "#B9F000",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
